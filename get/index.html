@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+   <script src="https://cdn.tailwindcss.com"></script>
+
+
+
+    <title>Random User (GET)</title>
+  </head>
+
+  <body class="bg-pink-100 min-h-screen flex items-center justify-center">
+    <!-- Requirements:
+     
+      - Button: Load user (id="btnLoad")
+      - Status text area (id="status")
+      - Result area (id="result") hidden at first (use class "hidden")
+      - Use at least 6 Tailwind utility classes (layout + spacing + typography)
+    -->
+  <div class="bg-white p-6 rounded-lg shadow-md w-80">
+    <h1 class="text-xl font-bold mb-4">Random User (GET)</h1>
+
+    <button
+      id="btnLoad"
+      class="bg-pink-500 text-white px-4 py-2 rounded hover:bg-blue-600 w-50"
+    >
+      Load user
+    </button>
+    <button
+  id="btnClear"
+  class="bg-pink-400 text-white px-4 py-2 rounded hover:bg-gray-500 w-50 mt-2"
+>
+  Clear
+</button>
+
+    <p id="status" class="text-sm text-gray-600 mt-3"></p>
+
+    <div id="result" class="mt-4 hidden">
+      <!-- User data will appear here -->
+    </div>
+  </div>
+
+
+    <!-- Your UI here -->
+
+
+    <script src="./app.js" defer></script> 
+
+
+  </body>
+</html>
